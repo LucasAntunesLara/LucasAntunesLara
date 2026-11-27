@@ -10,8 +10,8 @@ Com 4 anos de formação e prática em tecnologia pelo **IFRS - Campus Bento Gon
 - 🧠 Autodidata que gosta de estar sempre aprendendo.
 
 
-## 🖥️ Stack & Ferramentas 
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,js,ts,react,next,tailwind,mysql,postman&perline=7" width="50%" alt="Stacks & Ferramentas " />
+### 🖥️ Stack & Ferramentas 
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,js,ts,react,next,tailwind,mysql,postman&perline=7" width="40%" alt="Stacks & Ferramentas " />
 
 ### 📫 Entre em contato
 
