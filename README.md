@@ -1,13 +1,20 @@
-## Olá 👋, eu sou o Lucas!
-![Banner](https://github.com/user-attachments/assets/cbc3e5e9-7ec6-4738-bf11-0fbfd9d831ea)
-<br>
+# Olá 👋, eu sou o Lucas!
 
--  🧑‍💻 Sou um desenvolvedor web Full-Stack Júnior.
+📍 Bento Gonçalves, RS · 🎓 Análise e Desenvolvimento de Sistemas (IFRS)
+
+### Sobre mim
+Com 4 anos de formação e prática em tecnologia pelo **IFRS - Campus Bento Gonçalves** (Técnico em Informática para Internet e graduando em ADS), foco em código limpo, performance e design minimalista.
+
+-  🧑‍💻**Desenvolvedor Full-Stack com especialidade em Frontend**.
+-  🔭 Atualmente aprimorando meus conhecimentos em arquitetura de software e em **TypeScript** e **Node.js**.
 - 🧠 Autodidata que gosta de estar sempre aprendendo.
-- 📖 Graduando em **Análise e Desenvolvimento de Sistemas** | **IFRS - Campus Bento Gonçalves**.
-- 🎓 Formado em **Informática para Internet** | **IFRS - Campus Bento Gonçalves**
-.
 
 
-## 🖥️Tecnologias e ferramentas
-[![Tecnologias e ferramentas](https://skillicons.dev/icons?i=php,laravel,nodejs,js,ts,react,next,tailwind,mysql,postman&perline=5)](https://skillicons.dev)
+## 🖥️ Stack & Ferramentas 
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,js,ts,react,next,tailwind,mysql,postman&perline=7" width="50%" alt="Stacks & Ferramentas " />
+
+### 📫 Entre em contato
+
+[![Portfólio](https://img.shields.io/badge/Portfólio-0A0A0B?style=flat-square&logo=vercel&logoColor=B4A7F5)](https://lucasantuneslara.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0B?style=flat-square&logo=linkedin&logoColor=B4A7F5)](https://www.linkedin.com/in/lucasantuneslara/)
+[![Email](https://img.shields.io/badge/E--mail-0A0A0B?style=flat-square&logo=gmail&logoColor=B4A7F5)](mailto:lucasantuneslara06@gmail.com)
